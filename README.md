@@ -1,4 +1,4 @@
-# Virtual Painter 🎨
+# Webcam-Screen 🎨
 
 A computer vision-based virtual whiteboard application that allows you to draw on your screen using hand gestures. Built with Python, OpenCV, and Google's MediaPipe, this project tracks your hand landmarks in real-time to simulate a digital canvas.
 
